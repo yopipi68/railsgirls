@@ -1,0 +1,18 @@
+<div id="<%= dom_id idea %>">
+  <div>
+    <strong>Name:</strong>
+    <%= idea.name %>
+  </div>
+
+  <div>
+    <strong>Description:</strong>
+    <%= idea.description %>
+  </div>
+
+  <div>
+    <strong>Picture:</strong>
+    <%= image_tag(idea.picture_url, width: 600) if idea.picture? %>
+
+  </div>
+
+</div>
